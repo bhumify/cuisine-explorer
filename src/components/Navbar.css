@@ -1,0 +1,171 @@
+*{
+  margin:0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.navbar{
+  background-color:#7B1E1E;
+  /* background-color: rgb(63, 8, 74); */
+  width:100%;
+  height:10vh;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding:0 30px;
+}
+
+.left{
+  display: flex;
+  align-items: center;
+}
+
+.left p{
+  font-size: 24px;
+  font-family: "Lucida Handwriting", cursive;
+  color:#F8EDED;
+  margin-left: 30px;
+}
+
+.middle{
+   display: flex;
+   margin: auto;
+   gap:50px;
+   align-items: center;
+   cursor: pointer;
+}
+
+.middle a{
+  color:#F8EDED;
+  text-decoration: none;
+  font-size: 16px;
+  font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  padding:10px 0;
+  transition: all 0.3s ease-in-out;
+}
+
+a:hover{
+  color: #FFD166;
+}
+
+.right{
+  display: flex;
+  gap:10px;
+  align-items: center;
+  margin-right: 80px;
+}
+
+button{
+  width:90px;
+  height:30px;
+  border-radius: 10px;
+  background-color:rgb(207, 142, 3);
+  color:rgb(255, 254, 254);
+  border:none;
+  cursor: pointer;
+  transition: all 0.3s ease-in-out;
+}
+
+button:hover{
+  background-color: rgb(131, 93, 13);
+  color:rgb(255, 255, 255);
+}
+
+.right img{
+  cursor: pointer;
+}
+
+
+ @media (max-width:768px){
+  .navbar{
+    flex-direction: column;
+    height: auto;
+    gap:10px;
+    padding:15px 20px;
+  }
+
+  .left{
+    margin:0 auto;
+  }
+
+  .left img{
+    width:45px;
+    height:45px;
+  }
+
+  .left p{
+    margin-left: 5px;
+    font-size: 20px;
+  }
+
+  .middle {
+    margin:0;
+    width:100%;
+    justify-content: center;
+    gap:20px;
+  }
+
+  .middle a {
+    font-size: 14px;
+    padding:8px 5px;
+  }
+
+  .right{
+    margin:0 auto;
+    gap:15px;
+  }
+
+  button{
+    width:80px;
+    height:34px;
+  }
+}
+
+
+@media (max-width:480px){
+
+  .left{
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .left img{
+    width:40px;
+    height:40px;
+    margin-bottom: 8px;
+  }
+
+  .left p{
+
+    margin-top:10px;
+    font-size: 18px; 
+  }
+
+  .middle {
+    gap:4px;
+    flex-direction: column;
+  }
+
+  .middle a{
+    font-size: 12px;
+  }
+
+  .right{
+    justify-content: center;
+  }
+
+  .right img{
+    width:35px;
+    height:35px;
+  }
+
+  button{
+    width:55px;
+    font-size: 12px;
+  }
+
+}
+
+
+
+

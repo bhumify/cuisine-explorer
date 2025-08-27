@@ -1,0 +1,54 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing: border-box;
+}
+
+.recipecard{
+  min-width:350px;
+  min-height:300px;
+  height:auto;
+  background-color: rgb(135, 130, 130);
+  border-radius: 10px;
+}
+
+.recipecard h2{
+  color:white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding:20px 0;
+  max-width: 300px;
+  margin:0 auto;
+  word-wrap: break-word;
+  text-align: center;
+}
+
+.recipecard img{
+  max-width:250px;
+  height:auto;
+  display: block;
+  margin: 0 auto;
+  border-radius:10%;
+  object-fit: contain;
+  
+}
+
+.recipecard p{
+  max-width:300px;
+  width:100%;
+  color:white;
+  font-size: 16px;
+  display: block;
+  margin: 0 auto;
+  margin-top: 15px;
+  
+}
+
+.recipecard button{
+  min-width:130px;
+  height:35px;
+  display: block;
+  margin: 0 auto;
+  margin-bottom: 16px;
+}

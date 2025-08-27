@@ -1,0 +1,199 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing: border-box;
+}
+
+.explorepage{
+  width:100%;
+  min-height:100vh;
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  height:auto;
+  padding-bottom: 40px;
+}
+
+.searchbar{
+  margin-top: 80px; 
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  
+}
+
+.searchbar input{
+  
+  width:520px;
+  height:45px;
+  text-align: center;
+  border:none;
+  border-radius: 10px;
+  background-color: rgb(178, 173, 166);
+  font-size: 16px; 
+}
+
+.searchbar button svg{
+  margin-left: 7px;
+}
+
+.searchbar button{
+  
+  width:120px;
+  height:45px;
+  background-color: rgb(178, 173, 166);
+  font-size: 14px;
+}
+
+.mid-buttons{
+  margin-top: 30px;
+  position: relative;
+  display: flex;
+  justify-content: center;
+  gap:30px;
+  flex-wrap: wrap;
+  min-width: 600px;
+  position: relative; 
+}
+
+.mid-buttons button{
+  min-width:190px;
+  height:50px;
+  margin:35px;
+  font-size: 14px;
+}
+
+.recipe-list{
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap:40px;
+  margin-top: 20px;
+  align-items: flex-start;
+}
+
+.category-list,
+.cuisine-list {
+  display: flex;
+  list-style: none;
+  margin:10px 0;
+  cursor:pointer;
+  flex-wrap: wrap;
+  gap:18px;
+  padding:0;
+}
+
+ 
+.category-item,
+.cuisine-item {
+  background-color: #d6d3d3;  
+  padding: 8px 18px;           
+  border-radius: 20px;         
+  font-size: 14px;
+  cursor: pointer;
+  border: 1px solid #ddd;      
+  transition: all 0.2s ease;
+ 
+}
+ 
+
+.category-item:hover,
+.cuisine-item:hover {
+  background-color: #ffe5b4;  
+  border-color: #ff9800;       
+  transform: translateY(-2px); 
+}
+
+
+.category-item.active,
+.cuisine-item.active {
+  background-color: #ff9800;  
+  color: white;                
+  border-color: #ff9800;
+}
+
+.load-more-btn {
+  width:120px;
+  height:40px;
+  margin-top: 40px;
+  background-color: #652003;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 14px;
+  cursor: pointer;
+  transition:  0.3s;
+}
+
+.load-more-btn:hover {
+  background-color: #e68a00;
+}
+
+
+@media(max-width:768px){
+ .searchbar input{
+  width:420px;
+  height:43px;
+  font-size: 15px;
+  }
+
+  .searchbar button{
+  width:100px;
+  height:43px;
+  font-size: 13px;
+}
+
+.searchbar button svg{
+  margin-left: 5px;
+}
+
+.mid-buttons button{
+  min-width:160px;
+  height:48px;
+  margin:35px;
+  font-size:13px;
+}
+}
+
+@media(max-width:480px)
+{
+
+  .searchbar input{
+  width:250px; 
+  font-size: 14px;
+  }
+
+  .searchbar button{
+  width:50px;
+  height:43px;
+  font-size: 0px;
+
+}
+
+.searchbar button svg{
+  margin-left: 5px;
+  font-size: 16px;
+}
+
+.mid-buttons button{
+  min-width:120px;
+  height:44px;
+  margin:35px;
+  font-size:13px;
+  margin: 0px;
+}
+.mid-buttons{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  min-width: unset;
+  width:100%; 
+}
+.category-item, .cuisine-item{
+  padding:6px 12px;
+  font-size: 12px;
+}
+
+}
